@@ -1,0 +1,18 @@
+{
+  "name": "weather-activity-backend",
+  "version": "1.0.0",
+  "description": "Backend API for weather-based activity recommendations.",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "weather",
+    "activities",
+    "recommendations"
+  ],
+  "author": "",
+  "license": "MIT"
+}
